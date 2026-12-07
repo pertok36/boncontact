@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace pro — Boncontact</title>
+<meta name="description" content="Espace professionnels : filtrez les demandes qualifiées par activité, ville et distance, puis payez pour obtenir les coordonnées du client.">
+<meta name="theme-color" content="#0B5D4B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="site" style="background: #F6F3EC; color: #12211D; font-family: var(--body); font-size: 17px; line-height: 1.6; width: 100%; box-sizing: border-box">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header style="position: relative; z-index: 20; max-width: 1200px; margin: 0 auto; padding: 24px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" aria-label="Boncontact, accueil" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #12211D">
+<svg aria-hidden="true" width="40" height="32" viewBox="0 0 40 32"><circle cx="13" cy="16" r="12" fill="#0B5D4B"></circle><circle cx="27" cy="16" r="12" fill="#F5B83D" fill-opacity="0.92"></circle></svg>
+<span style="font-family: var(--display); font-weight: 800; font-size: 26px; letter-spacing: -0.5px">Boncontact</span>
+</a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
+<a href="index.html" style="color: #12211D; text-decoration: none; font-weight: 600">Accueil</a>
+<a href="demande.html" style="color: #12211D; text-decoration: none; font-weight: 600">Faire une demande</a>
+<a href="demandes.html" style="color: #12211D; text-decoration: none; font-weight: 600">Demandes</a>
+<a href="en-savoir-plus.html" style="color: #12211D; text-decoration: none; font-weight: 600">En savoir plus</a>
+<a href="espace-pro.html" aria-current="page" style="color: #0B5D4B; text-decoration: none; font-weight: 600">Espace pro</a>
+</nav>
+</header>
+<main id="contenu">
+<section id="espace-pro" style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 96px; box-sizing: border-box">
+<h1 style="margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(30px, 4vw, 44px); letter-spacing: -1px; line-height: 1.1">Espace pro</h1>
+<p style="margin: 16px 0 0; font-size: 19px; color: #4B5A55; max-width: 760px">Les demandes de particuliers, qualifiées par Boncontact. Vous voyez le besoin, le budget et l’échéance ; <strong>les coordonnées du client ne sont communiquées qu’après paiement</strong>. Chaque demande est transmise à deux professionnels au maximum.</p>
+<p style="margin: 8px 0 0; font-size: 13px; color: #4B5A55">Prix nets : TVA non applicable, art. 293 B du CGI.</p>
+<datalist id="domaines2">
+<option value="Paysagisme &amp; jardin"></option>
+<option value="Piscine &amp; spa"></option>
+<option value="Chauffage, poêle &amp; climatisation"></option>
+<option value="Plomberie"></option>
+<option value="Électricité &amp; énergie solaire"></option>
+<option value="Toiture &amp; charpente"></option>
+<option value="Menuiserie &amp; ouvertures"></option>
+<option value="Rénovation &amp; travaux"></option>
+<option value="Construction &amp; architecture"></option>
+<option value="Informatique &amp; réseaux"></option>
+<option value="Création digitale &amp; IA"></option>
+<option value="Automobile &amp; moto"></option>
+<option value="Nettoyage &amp; entretien"></option>
+<option value="Juridique, comptabilité &amp; administratif"></option>
+<option value="Finance &amp; assurance"></option>
+<option value="Immobilier"></option>
+<option value="Événementiel &amp; restauration"></option>
+<option value="Santé &amp; bien-être"></option>
+<option value="Cours &amp; formation"></option>
+<option value="Déménagement &amp; transport"></option>
+<option value="Animaux"></option>
+<option value="Sécurité &amp; serrurerie"></option>
+<option value="Garde d’enfants &amp; aide à domicile"></option>
+<option value="Bricolage &amp; réparations"></option>
+<option value="Communication &amp; impression"></option>
+<option value="Nuisibles &amp; dératisation"></option>
+</datalist>
+<datalist id="villes"></datalist>
+<form id="filtres" style="margin-top: 32px; padding: 28px; border-radius: 28px; background: #FFFFFF; box-shadow: 0 8px 28px rgba(18,33,29,0.07); display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 8px"><label for="flt-domaine" style="font-weight: 600">Votre activité</label><input id="flt-domaine" type="text" list="domaines2" autocomplete="off" placeholder="Ex. : piscine, plombier, site web..." style="box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 1.5px solid #7C8782; border-radius: 14px; font: inherit; font-size: 17px; background: #FFFFFF; color: #12211D"></div>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 8px"><label for="flt-ville" style="font-weight: 600">Votre ville</label><input id="flt-ville" type="text" list="villes" autocomplete="off" placeholder="Ex. : Lyon" style="box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 1.5px solid #7C8782; border-radius: 14px; font: inherit; font-size: 17px; background: #FFFFFF; color: #12211D"></div>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 8px"><label for="flt-km" style="font-weight: 600">Distance maximale</label><select id="flt-km" style="box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 1.5px solid #7C8782; border-radius: 14px; font: inherit; font-size: 17px; background: #FFFFFF; color: #12211D"><option value="10">10 km</option><option value="25">25 km</option><option value="50" selected>50 km</option><option value="100">100 km</option><option value="200">200 km</option><option value="0">Toute la France</option></select></div>
+<div style="flex: 0 0 auto; display: flex; align-items: flex-end"><button type="submit" style="min-height: 52px; padding: 0 32px; border: 0; border-radius: 999px; background: #0B5D4B; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer">Rechercher</button></div>
+</form>
+<div id="domain-pill" hidden aria-live="polite" style="margin-top: 16px; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: #DCEBE4; font-size: 15px"><span>Domaine repéré :</span><strong id="domain-label" style="color: #0B5D4B"></strong></div>
+<p id="etat" role="status" aria-live="polite" style="margin: 24px 0 0; font-weight: 600"></p>
+<div id="liste" style="margin-top: 16px; display: flex; flex-direction: column; gap: 16px"></div>
+<div id="archives" hidden>
+<h2 style="margin: 48px 0 0; font-family: var(--display); font-weight: 800; font-size: 22px">Demandes archivées</h2>
+<p style="margin: 8px 0 0; color: #4B5A55">Ces demandes ont reçu leurs 2 paiements : elles ne sont plus disponibles.</p>
+<div id="archives-liste" style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px"></div>
+</div>
+<div id="achat" hidden role="dialog" aria-modal="true" aria-labelledby="achat-titre" style="position: fixed; inset: 0; z-index: 1000; background: rgba(18,33,29,0.6); display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; padding: 24px 16px; box-sizing: border-box"><div style="width: 100%; max-width: 640px; margin: auto; padding: 36px; border-radius: 28px; background: #0B5D4B; color: #FFFFFF; box-sizing: border-box; box-shadow: 0 24px 64px rgba(0,0,0,0.35)">
+<h2 id="achat-titre" style="margin: 0; font-family: var(--display); font-weight: 800; font-size: 26px">Obtenir les coordonnées du client</h2>
+<p id="achat-resume" style="margin: 10px 0 0; color: #DCEBE4"></p>
+<form id="achat-form" style="margin-top: 20px; display: flex; flex-direction: column; gap: 16px; max-width: 560px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="a-email" style="font-weight: 600">Votre e-mail (les coordonnées y seront envoyées)</label><input id="a-email" type="email" required autocomplete="email" style="box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 1.5px solid #7C8782; border-radius: 14px; font: inherit; font-size: 17px; background: #FFFFFF; color: #12211D"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="a-tel" style="font-weight: 600">Votre numéro de téléphone</label><input id="a-tel" required type="tel" inputmode="tel" autocomplete="tel" pattern="[0-9 +.]{9,20}" placeholder="Ex. : 06 12 34 56 78" style="box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 1.5px solid #7C8782; border-radius: 14px; font: inherit; font-size: 17px; background: #FFFFFF; color: #12211D"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="a-siret" style="font-weight: 600">Numéro SIRET de votre entreprise (14 chiffres)</label><input id="a-siret" required type="text" inputmode="numeric" pattern="[0-9 ]{14,17}" placeholder="Ex. : 123 456 789 00012" style="box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 1.5px solid #7C8782; border-radius: 14px; font: inherit; font-size: 17px; background: #FFFFFF; color: #12211D"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="a-entreprise" style="font-weight: 600">Nom de votre entreprise</label><input id="a-entreprise" type="text" required autocomplete="organization" style="box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 1.5px solid #7C8782; border-radius: 14px; font: inherit; font-size: 17px; background: #FFFFFF; color: #12211D"></div>
+<label for="a-accept" style="display: flex; align-items: flex-start; gap: 14px; min-height: 44px; cursor: pointer"><input id="a-accept" type="checkbox" required style="flex: 0 0 auto; width: 24px; height: 24px; margin: 1px 0 0; accent-color: #F5B83D"><span style="font-size: 15px; line-height: 1.5">J’accepte les <a href="cgu.html" style="color: #F5B83D; font-weight: 600">conditions d’utilisation</a> (partie professionnels), notamment l’interdiction de céder ou revendre les coordonnées du client et de le démarcher de façon intempestive ou abusive. <strong>(obligatoire)</strong></span></label>
+<p id="achat-erreur" role="alert" style="margin: 0; color: #FFD9D9; font-weight: 600"></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><button id="payer" type="submit" style="min-height: 56px; padding: 0 28px; border: 0; border-radius: 999px; background: #F5B83D; color: #12211D; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer">Payer par carte</button><button id="annuler" type="button" style="min-height: 56px; padding: 0 24px; border: 2px solid #FFFFFF; border-radius: 999px; background: transparent; color: #FFFFFF; font: inherit; font-weight: 600; cursor: pointer">Annuler</button></div>
+<p style="margin: 0; font-size: 14px; color: #DCEBE4">Votre numéro SIRET est contrôlé avant l’ouverture du paiement. Paiement sécurisé par Stripe : Boncontact ne voit pas votre numéro de carte. Si la demande n’est plus disponible au moment du paiement, vous êtes remboursé automatiquement. Prix nets : TVA non applicable, article 293 B du CGI.</p>
+</form>
+</div></div>
+<div style="margin-top: 48px; padding-top: 20px; border-top: 1px solid #D9D3C5">
+<p style="margin: 0; font-size: 15px"><a href="en-savoir-plus.html#entreprise" style="font-weight: 600">Comment ça marche ?</a></p>
+</div>
+</section>
+</main>
+<footer style="border-top: 1px solid #E3DED2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg aria-hidden="true" width="32" height="26" viewBox="0 0 40 32"><circle cx="13" cy="16" r="12" fill="#0B5D4B"></circle><circle cx="27" cy="16" r="12" fill="#F5B83D" fill-opacity="0.92"></circle></svg>
+<span style="font-family: var(--display); font-weight: 800; font-size: 20px">Boncontact</span>
+</div>
+<nav aria-label="Liens légaux" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px">
+<a href="espace-pro.html" style="color: #4B5A55">Vous êtes professionnel ? Espace pro</a>
+<a href="mentions-legales.html" style="color: #4B5A55">Mentions légales</a>
+<a href="cgu.html" style="color: #4B5A55">Conditions d’utilisation</a>
+<a href="confidentialite.html" style="color: #4B5A55">Confidentialité</a>
+<a href="mentions-legales.html#editeur-du-site" style="color: #4B5A55">Contact</a>
+</nav>
+<div style="font-size: 15px; color: #4B5A55">© 2026 Boncontact</div>
+</div>
+</footer>
+</div>
+<script src="site.js" defer></script>
+<script src="demandes.js" defer></script>
+</body>
+</html>
