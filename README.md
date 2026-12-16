@@ -1,4 +1,4 @@
-# Boncontact — site statique
+# Leboncontact — site statique
 
 Site HTML/CSS/JS sans étape de build, prêt pour GitHub + Netlify.
 
@@ -23,7 +23,7 @@ Fonctionnement : une demande de particulier arrive par le formulaire → elle es
 À configurer une seule fois (Netlify → Project configuration → Environment variables) :
 - `STRIPE_SECRET_KEY` : clé secrète Stripe (commencez par `sk_test_...` pour tester).
 - `STRIPE_WEBHOOK_SECRET` : dans Stripe → Développeurs → Webhooks, ajoutez le point de terminaison `https://VOTRE-SITE/api/stripe-webhook` avec les événements `checkout.session.completed` et `checkout.session.expired`, puis copiez le « secret de signature » (`whsec_...`).
-- `RESEND_API_KEY` et `MAIL_FROM` : compte Resend (envoi des e-mails) et adresse expéditrice vérifiée (ex. `Boncontact <contact@votre-domaine.fr>`).
+- `RESEND_API_KEY` et `MAIL_FROM` : compte Resend (envoi des e-mails) et adresse expéditrice vérifiée (ex. `Leboncontact <contact@votre-domaine.fr>`).
 - `ADMIN_EMAIL` : votre adresse, pour être prévenu de chaque demande reçue et de chaque vente.
 - `SITE_URL` (facultatif) : adresse du site si vous utilisez un domaine personnalisé.
 
