@@ -46,3 +46,13 @@ Test : en mode test Stripe, carte `4242 4242 4242 4242`, date future, CVC quelco
 - `demandes.html`, `demandes.js`, `achat-confirme.html` : page des demandes et achat
 - `netlify/functions`, `netlify/lib` : fonctions serveur (stockage, liste, paiement Stripe, livraison par e-mail)
 - `package.json` : dépendance des fonctions (installée par Netlify)
+
+## Référencement (SEO)
+
+Ce qui est déjà en place : titres et descriptions uniques, balise canonique, Open Graph / Twitter (image de partage `og-image.png`), données structurées (Organization, WebSite, BreadcrumbList, Service, FAQPage), `sitemap.xml`, `robots.txt`, un seul titre H1 par page, 26 pages « Trouver un pro » (une par domaine) reliées entre elles, une page « Tous les domaines », pages techniques en `noindex` (merci, paiement, 404) et page `demandes.html` pointant vers `espace-pro.html` (même contenu).
+
+À faire une fois le site en ligne :
+1. **Adresse du site** : les balises canoniques et le plan du site utilisent l’adresse définie dans `prod_src/build2.py` (variable `SITE`, par défaut `https://boncontact.netlify.app`). Si vous changez le nom du site Netlify ou prenez un nom de domaine, régénérez le site avec `BC_SITE=https://votre-adresse python3 prod_src/build2.py` (ou demandez-le), sinon les balises pointeront vers l’ancienne adresse.
+2. **Google Search Console** (search.google.com/search-console) : ajoutez le site, puis « Sitemaps » → envoyez `sitemap.xml`. Faites de même sur Bing Webmaster Tools.
+3. **Nom de domaine personnalisé** (Netlify → Domain management) : recommandé pour la crédibilité et le référencement.
+4. Les résultats prennent des semaines. Ce qui compte ensuite : du contenu utile (guides, conseils par métier), des liens depuis d’autres sites (annuaires, partenaires, réseaux sociaux) et de vrais avis clients.

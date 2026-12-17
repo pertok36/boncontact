@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 Disallow: /merci.html
-Disallow: /merci-pro.html
+Disallow: /achat-confirme.html
+Disallow: /demandes.html
+
+Sitemap: https://boncontact.netlify.app/sitemap.xml
